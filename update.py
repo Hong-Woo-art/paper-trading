@@ -30,6 +30,7 @@ def main():
         "teams": {}, "bench": {}, "trades": ledger["trades"],
         "names": {t: v["name"] for t, v in CFG["tickers"].items()},
         "config": {k: CFG[k] for k in ("initial_cash", "fees_note", "teams")},
+        "market": json.loads((sim.ROOT / "market.json").read_text(encoding="utf-8")),
         "learn": json.loads((sim.ROOT / "learn.json").read_text(encoding="utf-8")),
     }
 

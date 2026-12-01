@@ -41,6 +41,11 @@
   details.study dd, dl.gl dd { margin:2px 0 0; line-height:1.6; color:var(--text); }
   .box ul { margin:0; padding-left:18px; line-height:1.7; font-size:14px; }
   .box a { color:var(--down); }
+  .mt { font-weight:700; font-size:15px; margin:4px 0 8px; }
+  .easy { background:var(--bg); border-radius:8px; padding:10px 12px; font-size:14px; margin-bottom:10px; }
+  .mteam { font-size:14px; line-height:1.7; }
+  details.past { margin-top:12px; border-top:1px solid var(--line); padding-top:10px; }
+  details.past summary { cursor:pointer; font-size:13px; font-weight:600; }
   .tabs { display:flex; gap:6px; margin-bottom:10px; flex-wrap:wrap; }
   .tabs button { border:1px solid var(--line); background:var(--bg); color:var(--text); padding:5px 12px; border-radius:999px; cursor:pointer; font-size:13px; }
   .tabs button.on { background:var(--text); color:var(--bg); }
@@ -51,6 +56,7 @@
   <h1>가짜돈 1,000만원 모의투자</h1>
   <div class="sub" id="sub"></div>
   <div class="cards" id="cards"></div>
+  <div class="box" id="market"></div>
   <div class="box">
     <h2>수익률 비교 (시작=0%)</h2>
     <div id="chart"></div>
@@ -66,7 +72,6 @@
     <div class="tabs" id="jtabs"></div>
     <div class="tbl" id="journal"></div>
   </div>
-  <div class="box" id="ctxbox"></div>
   <div class="box">
     <h2>용어 사전 (처음 보는 말은 여기서)</h2>
     <dl class="gl" id="gloss"></dl>
@@ -86,6 +91,16 @@ colors['KOSPI'] = '#9ca3af'; colors['S&P500'] = '#6b7280';
 document.getElementById('sub').textContent =
   `마지막 갱신 ${D.updated} · 기준일 ${D.dates[D.dates.length-1]} (미국 종목은 직전 거래일 종가) · 실제 돈이 아닌 모의투자예요`;
 
+// 오늘의 시장: 최신 글은 펼쳐두고, 지난 글은 접어둔다
+const entryHtml = e => `<div class="note">${e.basis}</div><div class="mt">${e.title}</div>
+  <div class="easy">💡 ${e.easy}</div><ul>${e.points.map(p => `<li>${p}</li>`).join('')}</ul>
+  ${e.teams ? `<p class="mteam"><b>우리 팀에는?</b> ${e.teams}</p>` : ''}
+  ${e.words.length ? `<p class="mteam"><b>오늘의 용어</b><br>${e.words.map(w => `<b>${w[0]}</b>: ${w[1]}`).join('<br>')}</p>` : ''}
+  <div class="note">출처: ${e.sources.map(s => `<a href="${s.u}" target="_blank" rel="noopener">${s.t}</a>`).join(' · ')}</div>`;
+const [latest, ...past] = D.market.entries;
+document.getElementById('market').innerHTML = `<h2>📰 시장은 왜 이래? (${latest.date})</h2>${entryHtml(latest)}` +
+  past.map(e => `<details class="past"><summary>${e.date} · ${e.title}</summary>${entryHtml(e)}</details>`).join('') +
+  `<div class="note">뉴스 해석은 매체마다 달라요. 정답이라기보다 '이런 이유가 거론된다' 정도로 읽어주세요. 투자 권유가 아닙니다.</div>`;
 // 요약 카드
 const cards = document.getElementById('cards');
 const card = (label, r, ret) =>
@@ -174,9 +189,6 @@ function showJournal(team) {
 }
 ['전체', ...teams].forEach(t => { const b = document.createElement('button'); b.textContent = t; b.dataset.t = t; b.onclick = () => showJournal(t); jtabs.appendChild(b); });
 showJournal('전체');
-const C = D.learn.context;
-document.getElementById('ctxbox').innerHTML = `<h2>${C.title}</h2><ul>${C.points.map(p => `<li>${p}</li>`).join('')}</ul>
-  <div class="note">출처: ${C.sources.map(s => `<a href="${s.u}" target="_blank" rel="noopener">${s.t}</a>`).join(' · ')}</div>`;
 document.getElementById('gloss').innerHTML = D.learn.glossary.map(g => `<dt>${g.w}</dt><dd>${g.d}</dd>`).join('');
 document.getElementById('foot').textContent = D.config.fees_note + ' 지수 기준선은 환율을 반영하지 않은 지수 등락률 그대로입니다. 이 페이지는 투자 권유가 아닙니다.';
 </script>
