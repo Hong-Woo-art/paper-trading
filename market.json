@@ -1,6 +1,52 @@
 {
  "entries": [
   {
+   "date": "2026-12-25",
+   "title": "성탄절이라 한국 증시는 쉬었어요. 어제 미국 증시는 크리스마스 이브에 세 지수가 모두 올랐어요",
+   "basis": "한국 12/25 휴장(마지막 마감은 12/24), 미국 12/24(현지, 조기 마감) 마감 기준",
+   "easy": "오늘은 성탄절이라 한국 주식시장이 열리지 않았어요. 어제 미국 증시는 오후 1시에 일찍 끝났는데, 미·중 무역휴전이 연장된다는 기대 속에 큰 기술주가 오르면서 지수가 모두 올랐어요.",
+   "points": [
+    "🇰🇷 12/25: 성탄절 휴장이라 코스피 거래가 없었어요. 가장 최근 마감은 12/24의 5,246.43이에요.",
+    "🇺🇸 미국 12/24(현지): 다우가 0.86% 오른 50,539.15, S&P500이 0.71% 오른 7,430.93, 나스닥이 0.63% 오른 25,187.15로 마감했다고 해요. 일부 매체는 S&P500과 나스닥 수치가 조금 달라서 소수점 차이는 있을 수 있어요.",
+    "🇺🇸 오를 때 거론된 이유는 미·중 무역휴전 연장 기대와 대형 기술주 상승이에요. 다만 물가가 끈질기게 높다는 지표 때문에 금리 부담을 걱정하는 시각도 남아 있어요.",
+    "🇺🇸 최고가 여부는 매체마다 달라요. 사상 최고치라고 쓴 곳도 있고, 최고치보다 아래라고 쓴 곳도 있어서 확정하지 않을게요. 미국 증시는 12/25에 쉬고 12/28에 다시 열려요.",
+    "⚠️ 보유 종목의 하루 5% 이상 급등락 뉴스는 직접 확인하지 못했어요. 이 모의투자는 가짜 돈이고 투자 권유가 아니에요."
+   ],
+   "teams": "",
+   "words": [
+    [
+     "조기 폐장",
+     "명절 전날처럼 특별한 날에 시장이 평소보다 일찍 문을 닫는 것을 말해요."
+    ],
+    [
+     "휴장",
+     "공휴일 등으로 시장이 하루 동안 문을 열지 않는 것이에요."
+    ],
+    [
+     "산타랠리",
+     "연말부터 새해 초까지 주가가 오르는 경향을 부르는 말이에요. 꼭 그렇게 되는 것은 아니에요."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Kitco: Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+     "u": "http://www.kitco.com/news/off-the-wire/2026-12-24/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains"
+    },
+    {
+     "t": "Stock Titan: Stock Market Today, December 24, 2026",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+    },
+    {
+     "t": "Daily Letter: Dow Rises 432.69 Points to 50,539.15 in the Christmas Eve Close",
+     "u": "https://dailyletter.us/story/dow-rises-432-69-points-50539-15-christmas-eve-close-s-p-500-gains-0-71-percent"
+    },
+    {
+     "t": "Seeking Alpha: Dow and S&P 500 closed at record highs on Christmas Eve",
+     "u": "https://seekingalpha.com/news/4535076-wall-street-dow-sp500-nasdaq"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "title": "코스피가 0.44% 올라 5,246으로 마감했어요. 미·중 무역휴전 연장 소식에 미국 증시도 반도체가 반등했어요",
    "basis": "한국 12/24 마감, 미국 12/23(현지) 마감 기준",
