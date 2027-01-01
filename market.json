@@ -1,6 +1,56 @@
 {
  "entries": [
   {
+   "date": "2027-01-01",
+   "title": "새해 첫날 한국 증시는 쉬었고, 미국은 작년 마지막 날 0.9% 안팎 내렸어요",
+   "basis": "한국 1/1(금) 휴장, 미국 12/31(목, 현지) 마감 기준",
+   "easy": "오늘은 새해 첫날이라 한국 증시가 쉬어서 코스피는 움직이지 않았어요. 어제(현지 기준) 미국 증시는 세 지수가 모두 내렸지만, 한 해 전체로는 올랐다고 해요.",
+   "points": [
+    "🇰🇷 1/1은 휴장이에요. 한국거래소는 새해 첫 거래일을 1월 4일(월)로 안내했고, 이날은 평소보다 1시간 늦은 오전 10시에 열린다고 해요. 직전 거래일인 12/30 코스피는 5,177.80으로 마감했어요.",
+    "🇺🇸 12/31(현지) 미국: S&P500이 약 0.9% 내려 7,265.61, 다우가 약 0.9% 내려 49,520.78, 나스닥이 약 1% 내려 24,493.17로 마감했다고 해요. 매체마다 등락률 표기가 조금 달라요(다우 -0.88%와 -0.9% 등). 지수 숫자는 서로 같았어요.",
+    "🇺🇸 S&P500은 이날까지 4거래일 연속 내렸지만, 2026년 한 해 전체로는 약 6% 올랐다고 해요. 거래가 한산한 연말이었고 다음 날은 미국도 쉬었어요.",
+    "🇺🇸 이날 하락의 직접 원인은 확인하지 못했어요. 연말에는 한 해 이익을 확정하려는 매도가 나오기도 하지만, 이번 날짜에 그렇다는 근거는 찾지 못했어요.",
+    "⚠️ 보유 종목 중 하루 5% 이상 급등락한 뉴스는 확인하지 못했어요. 이 모의투자는 가짜 돈이고 투자 권유가 아니에요."
+   ],
+   "teams": "",
+   "words": [
+    [
+     "신정 휴장",
+     "새해 첫날에는 증시가 쉬어서 주식을 사고팔 수 없어요."
+    ],
+    [
+     "거래일",
+     "증시가 실제로 열려 거래가 이루어지는 날이에요. 주말과 공휴일은 빠져요."
+    ],
+    [
+     "연간 수익률",
+     "한 해의 첫날 대비 마지막 날의 지수가 얼마나 올랐거나 내렸는지를 비율로 나타낸 거예요."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Yahoo Finance: How major US stock indexes fared Thursday 12/31/2026",
+     "u": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+    },
+    {
+     "t": "Greenwich Time: How major US stock indexes fared Thursday 12/31/2026",
+     "u": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-thursday-22605033.php"
+    },
+    {
+     "t": "CEO Economy: S&P 500 drops 0.90% in final 2026 session",
+     "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+    },
+    {
+     "t": "Korea JoongAng Daily: KRX to hold first trading session in 2027 on Jan. 4",
+     "u": "https://www.koreajoongangdaily.com/business/krx-to-hold-first-trading-session-in-2027-on-jan-4/13046587"
+    },
+    {
+     "t": "머니투데이: 내년 첫 증시 개장 1월4일 오전 10시",
+     "u": "https://www.mt.co.kr/stock/2026/12/30/2026123014330814201"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "title": "한국 증시는 올해 마지막 날 쉬었고, 미국은 12/30에 다우가 약 1% 내렸다고 해요",
    "basis": "한국 12/31(목) 휴장, 미국 12/30(수, 현지) 마감 기준",
